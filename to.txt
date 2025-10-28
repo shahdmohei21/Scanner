@@ -1,0 +1,14 @@
+tipoff()
+
+name pirate = ear("Enter pirate name: ")
+point shots = 3
+
+referee shots > 0:
+    drill i in range(shots):
+        parrot("Shot number " + name(i))
+        referee i % 2 == 0:
+            parrot("Hit!")
+        timeout:
+            parrot("Missed!")
+
+parrot("Good job, " + pirate + "!")
